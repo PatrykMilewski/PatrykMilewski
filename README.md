@@ -1,57 +1,60 @@
-<h1 align="center">Hi, I'm Patryk 👋</h1>
+<h1 align="center">
+  Hey, I'm Patryk
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" alt="wave">
+</h1>
+
 <p align="center">
-  <b>Senior Backend / Cloud Engineer</b> &nbsp;•&nbsp; Gdańsk, Poland 🇵🇱
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=FF9900&center=true&vCenter=true&width=520&lines=Senior+Backend+%2F+Cloud+Engineer;Building+on+AWS+for+7%2B+years;Serverless+%E2%80%A2+Event-driven+%E2%80%A2+Cloud-native;Confidential+computing+nerd+%F0%9F%94%90" alt="typing">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/patryk-milewski"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:patryk.milewski@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/AWS-Pro%20%2B%20Specialty-FF9900?style=flat&logo=amazonaws&logoColor=white" alt="AWS Certified">
+  <a href="https://www.linkedin.com/in/patryk-milewski"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:patryk.milewski@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <img src="https://img.shields.io/badge/Gda%C5%84sk%2C_PL-0d1117?style=for-the-badge&logo=googlemaps&logoColor=white">
 </p>
 
 ---
 
-### About
+### 🧑‍💻 &nbsp;About
 
-7+ years building distributed, event-driven systems on AWS for **fintech** and **media** companies. I design cloud-native backends end-to-end — from APIs and data layers to IaC, CI/CD and observability — and I enjoy being the person who sets the engineering standards a small team grows around.
+I'm a senior backend engineer who's spent the last **7+ years shipping distributed, event-driven systems on AWS** — for fintech, video streaming, and digital transformation work. I tend to be the person who shows up to a small team and walks out having defined the architecture, the IaC patterns, the testing standards, and the deployment story.
 
-Currently at **[io.finnet](https://io.finnet)**, architecting the SaaS and on-premise platform that processes transactions for banks and crypto exchanges, including zero-trust deployments built on **confidential computing**.
+Right now I'm at **[io.finnet](https://io.finnet)**, building the platform that processes transactions for banks and crypto exchanges — including zero-trust deployments running on **confidential computing**.
 
-### What I do
+### 🛠️ &nbsp;What I'm good at
 
-- 🏗️ **Serverless & cloud-native** — AWS CDK, Lambda, DynamoDB, AppSync, EventBridge, Step Functions
-- 🔌 **APIs at scale** — REST and GraphQL, operating at tens of millions of requests / month
-- 🔐 **Zero-trust & confidential computing** — Azure Confidential Containers, attestation, secure enclaves
-- 📦 **IaC & DevOps** — AWS CDK, Pulumi, Terraform, Serverless Framework, GitHub Actions
-- 📈 **Observability** — Grafana, DataDog, CloudWatch, distributed tracing for event-driven systems
-- 🧭 **Standards & leadership** — defining company-wide architecture, tooling and deployment patterns
+- ⚡ &nbsp;**Serverless & cloud-native** — AWS CDK, Lambda, DynamoDB, AppSync, EventBridge, Step Functions
+- 🌐 &nbsp;**APIs at scale** — REST and GraphQL, operating at tens of millions of requests / month
+- 🔐 &nbsp;**Zero-trust & confidential computing** — Azure Confidential Containers, attestation, secure enclaves
+- 🏗️ &nbsp;**IaC & DevOps** — AWS CDK, Pulumi, Terraform, Serverless Framework, GitHub Actions
+- 📈 &nbsp;**Observability** — Grafana, DataDog, CloudWatch, tracing for event-driven systems
+- 🧭 &nbsp;**Setting the bar** — company-wide architecture, tooling and deployment standards
 
-### Stack I reach for
+### ⚙️ &nbsp;My toolbox
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![AWS CDK](https://img.shields.io/badge/AWS%20CDK-FF9900?style=flat&logo=amazonwebservices&logoColor=white)
-![Serverless](https://img.shields.io/badge/Serverless-FD5750?style=flat&logo=serverless&logoColor=white)
-![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=flat&logo=pulumi&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat&logo=datadog&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white">
+  <img src="https://img.shields.io/badge/AWS%20CDK-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white">
+  <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white">
+  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white">
+  <img src="https://img.shields.io/badge/Serverless-FD5750?style=flat-square&logo=serverless&logoColor=white">
+  <img src="https://img.shields.io/badge/Pulumi-8A3391?style=flat-square&logo=pulumi&logoColor=white">
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white">
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white">
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white">
+  <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+</p>
 
-### Certifications
-
-**AWS** — DevOps Engineer Pro · Security Specialty · Developer Associate · Solutions Architect Associate
-**Scrum.org** — PSM I · PSPO I · PSD I · PSK I · SPS
-
-### Beyond the day job
-
-🔧 Co-founded **[Raspberry Wallet](https://github.com/RaspberryWallet)** — a modular cryptocurrency hardware wallet built on a Raspberry Pi Zero W (Bachelor's project, Gdańsk University of Technology).
+---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PatrykMilewski&show_icons=true&hide_border=true&theme=transparent&hide=issues" alt="GitHub stats" height="140">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatrykMilewski&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" height="140">
+  <i>💬 &nbsp;Always up for a chat about Serverless trade-offs, IaC patterns, or how to keep a small team's velocity high.</i>
 </p>
