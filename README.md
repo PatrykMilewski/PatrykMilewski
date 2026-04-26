@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=FF9900&center=true&vCenter=true&width=520&lines=Senior+Backend+%2F+Cloud+Engineer;Building+on+AWS+for+7%2B+years;Serverless+%E2%80%A2+Event-driven+%E2%80%A2+Cloud-native;Confidential+computing+nerd+%F0%9F%94%90" alt="typing">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=FF9900&center=true&vCenter=true&width=520&lines=Senior+Backend+%2F+Cloud+%2F+Platform+Engineer;Building+on+AWS+for+7%2B+years;Serverless+%E2%80%A2+Event-driven+%E2%80%A2+Cloud-native" alt="typing">
   </a>
 </p>
 
@@ -19,18 +19,16 @@
 
 ### 🧑‍💻 &nbsp;About
 
-I'm a senior backend engineer who's spent the last **7+ years shipping distributed, event-driven systems on AWS** — for fintech, video streaming, and digital transformation work. I tend to be the person who shows up to a small team and walks out having defined the architecture, the IaC patterns, the testing standards, and the deployment story.
-
-Right now I'm at **[io.finnet](https://io.finnet)**, building the platform that processes transactions for banks and crypto exchanges — including zero-trust deployments running on **confidential computing**.
+7+ years shipping distributed, event-driven systems on AWS — for fintech, video streaming, and digital transformation work. Currently at **[io.finnet](http://iofinnet.com/)**, building the platform that processes transactions for banks and crypto exchanges.
 
 ### 🛠️ &nbsp;What I'm good at
 
 - ⚡ &nbsp;**Serverless & cloud-native** — AWS CDK, Lambda, DynamoDB, AppSync, EventBridge, Step Functions
-- 🌐 &nbsp;**APIs at scale** — REST and GraphQL, operating at tens of millions of requests / month
-- 🔐 &nbsp;**Zero-trust & confidential computing** — Azure Confidential Containers, attestation, secure enclaves
-- 🏗️ &nbsp;**IaC & DevOps** — AWS CDK, Pulumi, Terraform, Serverless Framework, GitHub Actions
-- 📈 &nbsp;**Observability** — Grafana, DataDog, CloudWatch, tracing for event-driven systems
+- 🌐 &nbsp;**APIs at scale** — REST and GraphQL
+- 🏗️ &nbsp;**IaC & DevOps** — AWS CDK, Serverless Framework, GitHub Actions, Terraform, Pulumi
+- 📈 &nbsp;**Observability** — CloudWatch, Grafana, DataDog, tracing for event-driven systems
 - 🧭 &nbsp;**Setting the bar** — company-wide architecture, tooling and deployment standards
+- 🔐 &nbsp;**Zero-trust & confidential computing** — Azure Confidential Containers, attestation, secure enclaves
 
 ### ⚙️ &nbsp;My toolbox
 
@@ -53,8 +51,3 @@ Right now I'm at **[io.finnet](https://io.finnet)**, building the platform that 
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
 </p>
 
----
-
-<p align="center">
-  <i>💬 &nbsp;Always up for a chat about Serverless trade-offs, IaC patterns, or how to keep a small team's velocity high.</i>
-</p>
